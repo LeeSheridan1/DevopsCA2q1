@@ -1,0 +1,80 @@
+  505  cd CA2
+  506  ls
+  507  ssh -T gh:github.com
+  508  ssh -T git@github.com:LeeSheridan1
+  509  ssh -T git@github.com
+  510  git clone git@github.com:pearse1104/devopsCA2q1.git
+  511  ls
+  512  git clone git@github.com:LeeSheridan1/DevopsCA2q1.git
+  513  ls
+  514  cd devopsCA2q1/
+  515  ls
+  516  cd ..
+  517  cd DevopsCA2q1/
+  518  mkdir .github
+  519  mkdir .github/workloads
+  520  ls
+  521  ls -a
+  522  vi .github/workloads/cicd.yml
+  523  vi index.html
+  524  git add .
+  525  git commit -m "cicd V1 - fixed htm to html"
+  526  git push
+  527  ls -a
+  528  cd .github
+  529  ls -a
+  530  cd workloads
+  531  ls
+  532  cd ../..
+  533  git pull 
+  534  rm .github/workloads
+  535  cd .github
+  536  rm workloads
+  537  del workloads
+  538  bash --help
+  539  cd ..
+  540  git clone git@github.com:LeeSheridan1/DevopsCA2q1.git
+  541  ls 
+  542  cd ..
+  543  ls
+  544  git clone git@github.com:LeeSheridan1/DevopsCA2q1.git
+  545  cd ..
+  546  mkdir CA2_Devops
+  547  cd CA2_Devops/
+  548  git clone git@github.com:pearse1104/devopsCA2q1.git
+  549  ls
+  550  git clone git@github.com:LeeSheridan1/DevopsCA2q1.git
+  551  cd DevopsCA2q1/
+  552  mkdir .github
+  553  mkdir .github/workflow
+  554  vi .github/workflow/cicd.yml
+  555  vi index.html
+  556  ls
+  557  git add .
+  558  git commit -m "Added files"
+  559  git push
+  560  vi .github/workflow/cicd.yml
+  561  git add .
+  562  git commit -m "Fix yaml"
+  563  git push
+  564  mv .github/workflow .github/workflows
+  565  ls -a
+  566  cd .github
+  567  ls
+  568  git add .
+  569  git commit -m "Fix typo in workflows name"
+  570  git push
+  571  vi index.html
+  572  ls
+  573  cd ..
+  574  ls
+  575  vi index.html
+  576  vi .github/workflow/cicd.yml
+  577  vi .github/workflows/cicd.yml
+  578  git add .
+  579  git commit -m "Changed html file yaml should now work"
+  580  git push
+  581  whoami > Me.txt
+  582  cat whoami
+  583  vi Me.txt 
+  584  history 80 > History.txt
